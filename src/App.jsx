@@ -287,4 +287,11 @@ export default function App() {
       {/* Footer */}
       <footer className="footer">
         <div className="container">
- 
+          <p className="footer-text">
+            Built with React & Machine Learning — Open Source
+          </p>
+        </div>
+      </footer>
+    </div>
+  )
+}
